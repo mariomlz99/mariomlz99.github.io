@@ -12,11 +12,10 @@
   venue: IEEE SSRR
   type: Conference
   presentations: [Oral]
-  status: Provisional
   image: /assets/img/publication_preview/2026_ssrr_preview.gif
   image_alt: Animated Blender simulator preview showing synthetic PFM-1 and PMA-2 landmines in vegetation
   # Animation from assets/simulator_preview.gif in the repository below.
-  paper:
+  paper: https://doi.org/10.1109/SSRR71773.2026.11813325
   repository: https://github.com/mariomlz99/ssrr2026-photoreal-landmine
 
 - id: eccv-2026
