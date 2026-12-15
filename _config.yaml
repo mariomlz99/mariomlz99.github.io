@@ -1,4 +1,6 @@
 title: Mario Malizia
+url: "https://mariomlz99.github.io"
+baseurl: ""
 first_name: Mario
 last_name: Malizia
 description: >
@@ -58,3 +60,9 @@ plugins:
 # -----------------------------------------------------------------------------
 social:
   # Gestiti in about.md per un look più pulito accanto al nome
+
+# Keep theme demonstration files out of the published site.
+exclude:
+  - assets/pdf/example_pdf.pdf
+  - assets/html/relativity.html
+  - assets/plotly/demo.html

@@ -1,6 +1,8 @@
 # Newest first. All entries use the same card in _includes/research-card.liquid.
 # Leave paper blank until a public link is available; the card shows a placeholder.
 - id: ssrr-2026
+  paper_label: IEEE Xplore
+  pdf: /assets/pdf/ssrr-2026.pdf
   title: "Towards replacing real images with synthetic data for surface landmine detection"
   year: 2026
   authors:
@@ -19,6 +21,8 @@
   repository: https://github.com/mariomlz99/ssrr2026-photoreal-landmine
 
 - id: eccv-2026
+  paper_label: arXiv
+  pdf: /assets/pdf/eccv-2026.pdf
   title: "Diffuse the object, keep its label: curating detector training data from a few unlabeled photographs via VLM-built 3D vegetation scenes"
   year: 2026
   authors:
@@ -32,9 +36,11 @@
   presentations: [Oral, Poster]
   image: /assets/img/publication_preview/2026_eccv_thumbnail.png
   image_alt: Synthetic vegetation scenes for the CDEL workshop paper on detector training data
-  paper: https://arxiv.org/pdf/2608.09691
+  paper: https://arxiv.org/abs/2608.09691
 
 - id: ral-2025
+  paper_label: IEEE Xplore
+  pdf: /assets/pdf/ral-2025.pdf
   title: "MineInsight: a multi-sensor dataset for humanitarian demining robotics in off-road environments"
   year: 2025
   authors:
@@ -54,6 +60,8 @@
   repository: https://github.com/mariomlz99/MineInsight
 
 - id: iccas-2025
+  paper_label: IEEE Xplore
+  pdf: /assets/pdf/iccas-2025.pdf
   title: "PFM-1 landmine detection in vegetation using thermal imaging with limited training data"
   year: 2025
   authors:
@@ -72,6 +80,8 @@
   repository: https://github.com/mariomlz99/pfm1-thermal-detection
 
 - id: roman-2024
+  paper_label: arXiv
+  pdf: /assets/pdf/roman-2024.pdf
   title: "HADRON: human-friendly control and artificial intelligence for military drone operations"
   year: 2024
   authors:
@@ -90,6 +100,8 @@
   paper: https://arxiv.org/abs/2408.07063
 
 - id: icra-2024
+  paper_label: arXiv
+  pdf: /assets/pdf/icra-2024.pdf
   title: A multi-robot system for the detection of explosive devices
   year: 2024
   authors:
@@ -108,4 +120,4 @@
   presentations: [Poster]
   image: /assets/img/publication_preview/2024_icra_thumbnail.png
   image_alt: Multi-robot system for explosive-device detection in the field
-  paper: https://arxiv.org/pdf/2404.14167
+  paper: https://arxiv.org/abs/2404.14167

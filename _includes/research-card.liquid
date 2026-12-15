@@ -14,9 +14,12 @@
     </div>
     <div class="research-links">
       {%- if entry.paper -%}
-      <a class="research-link research-link--paper" href="{{ entry.paper | escape }}" aria-label="Paper: {{ entry.title | escape }}">Paper</a>
+      <a class="research-link research-link--paper" href="{{ entry.paper | escape }}" aria-label="{{ entry.paper_label | default: 'Paper' | escape }}: {{ entry.title | escape }}">{{ entry.paper_label | default: 'Paper' | escape }}</a>
       {%- else -%}
       <span class="research-link research-link--pending" aria-disabled="true">Paper — coming soon</span>
+      {%- endif -%}
+      {%- if entry.pdf -%}
+      <a class="research-link research-link--paper" href="{{ entry.pdf | relative_url }}" aria-label="Free PDF: {{ entry.title | escape }}">PDF</a>
       {%- endif -%}
       {%- if entry.repository -%}
       <a class="research-link research-link--repository" href="{{ entry.repository | escape }}" aria-label="Repository: {{ entry.title | escape }}">Repository</a>
